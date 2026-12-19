@@ -1,0 +1,770 @@
+{
+  "settings": [
+    {
+      "id": "site",
+      "title": {
+        "ar": "ياسمين · تفريش المساجد",
+        "fr": "Yasmin · Tapis de mosquée",
+        "en": "Yasmin · Mosque carpets"
+      },
+      "hero": {
+        "ar": "تفاصيل تنسج السكينة.",
+        "fr": "Des détails qui inspirent la sérénité.",
+        "en": "Details woven for serenity."
+      },
+      "description": {
+        "ar": "ألوان متناسقة، خامات مختارة وتفاصيل تليق بمساحات الصلاة. اكتشف الموديلات وشاهد الصور من أعمالنا.",
+        "fr": "Des couleurs harmonieuses et des matières choisies pour vos espaces de prière. Découvrez nos modèles et nos réalisations.",
+        "en": "Considered colors and materials for prayer spaces. Explore the collection and see our work."
+      },
+      "image": "media/photos/yasmine-01.jpg",
+      "logo": "media/brand/logo.png",
+      "currency": "DZD",
+      "eurRate": 0,
+      "usdRate": 0,
+      "communityEnabled": true,
+      "status": "published"
+    },
+    {
+      "id": "gallery",
+      "title": {
+        "ar": "معرض الصور والفيديو",
+        "fr": "Photos et vidéos",
+        "en": "Photos and videos"
+      },
+      "description": {
+        "ar": "",
+        "fr": "",
+        "en": ""
+      },
+      "status": "published"
+    },
+    {
+      "id": "jobs",
+      "title": {
+        "ar": "من أعمالنا",
+        "fr": "Nos réalisations",
+        "en": "Our work"
+      },
+      "description": {
+        "ar": "",
+        "fr": "",
+        "en": ""
+      },
+      "status": "published"
+    },
+    {
+      "id": "models",
+      "title": {
+        "ar": "الموديلات",
+        "fr": "Les modèles",
+        "en": "The collection"
+      },
+      "description": {
+        "ar": "",
+        "fr": "",
+        "en": ""
+      },
+      "status": "published"
+    },
+    {
+      "id": "community",
+      "title": {
+        "ar": "مجتمع ياسمين",
+        "fr": "La communauté Yasmin",
+        "en": "Yasmin community"
+      },
+      "description": {
+        "ar": "",
+        "fr": "",
+        "en": ""
+      },
+      "status": "published"
+    },
+    {
+      "id": "contact",
+      "title": {
+        "ar": "تواصل معنا",
+        "fr": "Contactez-nous",
+        "en": "Contact us"
+      },
+      "description": {
+        "ar": "",
+        "fr": "",
+        "en": ""
+      },
+      "status": "published"
+    }
+  ],
+  "categories": [
+    {
+      "id": "mosque",
+      "title": {
+        "ar": "زربية المساجد",
+        "fr": "Tapis de mosquée",
+        "en": "Mosque carpets"
+      },
+      "status": "published"
+    }
+  ],
+  "models": [
+    {
+      "id": "model-1",
+      "title": {
+        "ar": "مجموعة ياسمين 01",
+        "fr": "Collection Yasmin 01",
+        "en": "Yasmin collection 01"
+      },
+      "description": {
+        "ar": "اكتشف تفاصيل النقشة والخامات المتوفرة.",
+        "fr": "Découvrez le motif et les matières disponibles.",
+        "en": "Explore the pattern and available materials."
+      },
+      "image": "media/photos/yasmine-01.jpg",
+      "category": "mosque",
+      "economy": 2500,
+      "premium": 3000,
+      "luxury": 4200,
+      "status": "published"
+    },
+    {
+      "id": "model-2",
+      "title": {
+        "ar": "مجموعة ياسمين 02",
+        "fr": "Collection Yasmin 02",
+        "en": "Yasmin collection 02"
+      },
+      "description": {
+        "ar": "اكتشف تفاصيل النقشة والخامات المتوفرة.",
+        "fr": "Découvrez le motif et les matières disponibles.",
+        "en": "Explore the pattern and available materials."
+      },
+      "image": "media/photos/yasmine-02.jpg",
+      "category": "mosque",
+      "economy": 2500,
+      "premium": 3000,
+      "luxury": 4200,
+      "status": "published"
+    },
+    {
+      "id": "model-3",
+      "title": {
+        "ar": "مجموعة ياسمين 03",
+        "fr": "Collection Yasmin 03",
+        "en": "Yasmin collection 03"
+      },
+      "description": {
+        "ar": "اكتشف تفاصيل النقشة والخامات المتوفرة.",
+        "fr": "Découvrez le motif et les matières disponibles.",
+        "en": "Explore the pattern and available materials."
+      },
+      "image": "media/photos/yasmine-03.jpg",
+      "category": "mosque",
+      "economy": 2500,
+      "premium": 3000,
+      "luxury": 4200,
+      "status": "published"
+    },
+    {
+      "id": "model-4",
+      "title": {
+        "ar": "مجموعة ياسمين 04",
+        "fr": "Collection Yasmin 04",
+        "en": "Yasmin collection 04"
+      },
+      "description": {
+        "ar": "اكتشف تفاصيل النقشة والخامات المتوفرة.",
+        "fr": "Découvrez le motif et les matières disponibles.",
+        "en": "Explore the pattern and available materials."
+      },
+      "image": "media/photos/yasmine-04.jpg",
+      "category": "mosque",
+      "economy": 2500,
+      "premium": 3000,
+      "luxury": 4200,
+      "status": "published"
+    },
+    {
+      "id": "model-5",
+      "title": {
+        "ar": "مجموعة ياسمين 05",
+        "fr": "Collection Yasmin 05",
+        "en": "Yasmin collection 05"
+      },
+      "description": {
+        "ar": "اكتشف تفاصيل النقشة والخامات المتوفرة.",
+        "fr": "Découvrez le motif et les matières disponibles.",
+        "en": "Explore the pattern and available materials."
+      },
+      "image": "media/photos/yasmine-05.jpg",
+      "category": "mosque",
+      "economy": 2500,
+      "premium": 3000,
+      "luxury": 4200,
+      "status": "published"
+    },
+    {
+      "id": "model-6",
+      "title": {
+        "ar": "مجموعة ياسمين 06",
+        "fr": "Collection Yasmin 06",
+        "en": "Yasmin collection 06"
+      },
+      "description": {
+        "ar": "اكتشف تفاصيل النقشة والخامات المتوفرة.",
+        "fr": "Découvrez le motif et les matières disponibles.",
+        "en": "Explore the pattern and available materials."
+      },
+      "image": "media/photos/yasmine-06.jpg",
+      "category": "mosque",
+      "economy": 2500,
+      "premium": 3000,
+      "luxury": 4200,
+      "status": "published"
+    },
+    {
+      "id": "model-7",
+      "title": {
+        "ar": "مجموعة ياسمين 07",
+        "fr": "Collection Yasmin 07",
+        "en": "Yasmin collection 07"
+      },
+      "description": {
+        "ar": "اكتشف تفاصيل النقشة والخامات المتوفرة.",
+        "fr": "Découvrez le motif et les matières disponibles.",
+        "en": "Explore the pattern and available materials."
+      },
+      "image": "media/photos/yasmine-07.jpg",
+      "category": "mosque",
+      "economy": 2500,
+      "premium": 3000,
+      "luxury": 4200,
+      "status": "published"
+    },
+    {
+      "id": "model-8",
+      "title": {
+        "ar": "مجموعة ياسمين 08",
+        "fr": "Collection Yasmin 08",
+        "en": "Yasmin collection 08"
+      },
+      "description": {
+        "ar": "اكتشف تفاصيل النقشة والخامات المتوفرة.",
+        "fr": "Découvrez le motif et les matières disponibles.",
+        "en": "Explore the pattern and available materials."
+      },
+      "image": "media/photos/yasmine-08.jpg",
+      "category": "mosque",
+      "economy": 2500,
+      "premium": 3000,
+      "luxury": 4200,
+      "status": "published"
+    },
+    {
+      "id": "model-9",
+      "title": {
+        "ar": "مجموعة ياسمين 09",
+        "fr": "Collection Yasmin 09",
+        "en": "Yasmin collection 09"
+      },
+      "description": {
+        "ar": "اكتشف تفاصيل النقشة والخامات المتوفرة.",
+        "fr": "Découvrez le motif et les matières disponibles.",
+        "en": "Explore the pattern and available materials."
+      },
+      "image": "media/photos/yasmine-09.jpg",
+      "category": "mosque",
+      "economy": 2500,
+      "premium": 3000,
+      "luxury": 4200,
+      "status": "published"
+    },
+    {
+      "id": "model-10",
+      "title": {
+        "ar": "مجموعة ياسمين 10",
+        "fr": "Collection Yasmin 10",
+        "en": "Yasmin collection 10"
+      },
+      "description": {
+        "ar": "اكتشف تفاصيل النقشة والخامات المتوفرة.",
+        "fr": "Découvrez le motif et les matières disponibles.",
+        "en": "Explore the pattern and available materials."
+      },
+      "image": "media/photos/yasmine-10.jpg",
+      "category": "mosque",
+      "economy": 2500,
+      "premium": 3000,
+      "luxury": 4200,
+      "status": "published"
+    },
+    {
+      "id": "model-11",
+      "title": {
+        "ar": "مجموعة ياسمين 11",
+        "fr": "Collection Yasmin 11",
+        "en": "Yasmin collection 11"
+      },
+      "description": {
+        "ar": "اكتشف تفاصيل النقشة والخامات المتوفرة.",
+        "fr": "Découvrez le motif et les matières disponibles.",
+        "en": "Explore the pattern and available materials."
+      },
+      "image": "media/photos/yasmine-11.jpg",
+      "category": "mosque",
+      "economy": 2500,
+      "premium": 3000,
+      "luxury": 4200,
+      "status": "published"
+    },
+    {
+      "id": "model-12",
+      "title": {
+        "ar": "مجموعة ياسمين 12",
+        "fr": "Collection Yasmin 12",
+        "en": "Yasmin collection 12"
+      },
+      "description": {
+        "ar": "اكتشف تفاصيل النقشة والخامات المتوفرة.",
+        "fr": "Découvrez le motif et les matières disponibles.",
+        "en": "Explore the pattern and available materials."
+      },
+      "image": "media/photos/yasmine-12.jpg",
+      "category": "mosque",
+      "economy": 2500,
+      "premium": 3000,
+      "luxury": 4200,
+      "status": "published"
+    }
+  ],
+  "gallery": [
+    {
+      "id": "photo-1",
+      "title": {
+        "ar": "من تفاصيل أعمالنا 1",
+        "fr": "Détail de réalisation 1",
+        "en": "Project detail 1"
+      },
+      "image": "media/photos/yasmine-01.jpg",
+      "mediaType": "image",
+      "category": "mosque",
+      "status": "published"
+    },
+    {
+      "id": "photo-2",
+      "title": {
+        "ar": "من تفاصيل أعمالنا 2",
+        "fr": "Détail de réalisation 2",
+        "en": "Project detail 2"
+      },
+      "image": "media/photos/yasmine-02.jpg",
+      "mediaType": "image",
+      "category": "mosque",
+      "status": "published"
+    },
+    {
+      "id": "photo-3",
+      "title": {
+        "ar": "من تفاصيل أعمالنا 3",
+        "fr": "Détail de réalisation 3",
+        "en": "Project detail 3"
+      },
+      "image": "media/photos/yasmine-03.jpg",
+      "mediaType": "image",
+      "category": "mosque",
+      "status": "published"
+    },
+    {
+      "id": "photo-4",
+      "title": {
+        "ar": "من تفاصيل أعمالنا 4",
+        "fr": "Détail de réalisation 4",
+        "en": "Project detail 4"
+      },
+      "image": "media/photos/yasmine-04.jpg",
+      "mediaType": "image",
+      "category": "mosque",
+      "status": "published"
+    },
+    {
+      "id": "photo-5",
+      "title": {
+        "ar": "من تفاصيل أعمالنا 5",
+        "fr": "Détail de réalisation 5",
+        "en": "Project detail 5"
+      },
+      "image": "media/photos/yasmine-05.jpg",
+      "mediaType": "image",
+      "category": "mosque",
+      "status": "published"
+    },
+    {
+      "id": "photo-6",
+      "title": {
+        "ar": "من تفاصيل أعمالنا 6",
+        "fr": "Détail de réalisation 6",
+        "en": "Project detail 6"
+      },
+      "image": "media/photos/yasmine-06.jpg",
+      "mediaType": "image",
+      "category": "mosque",
+      "status": "published"
+    },
+    {
+      "id": "photo-7",
+      "title": {
+        "ar": "من تفاصيل أعمالنا 7",
+        "fr": "Détail de réalisation 7",
+        "en": "Project detail 7"
+      },
+      "image": "media/photos/yasmine-07.jpg",
+      "mediaType": "image",
+      "category": "mosque",
+      "status": "published"
+    },
+    {
+      "id": "photo-8",
+      "title": {
+        "ar": "من تفاصيل أعمالنا 8",
+        "fr": "Détail de réalisation 8",
+        "en": "Project detail 8"
+      },
+      "image": "media/photos/yasmine-08.jpg",
+      "mediaType": "image",
+      "category": "mosque",
+      "status": "published"
+    },
+    {
+      "id": "photo-9",
+      "title": {
+        "ar": "من تفاصيل أعمالنا 9",
+        "fr": "Détail de réalisation 9",
+        "en": "Project detail 9"
+      },
+      "image": "media/photos/yasmine-09.jpg",
+      "mediaType": "image",
+      "category": "mosque",
+      "status": "published"
+    },
+    {
+      "id": "photo-10",
+      "title": {
+        "ar": "من تفاصيل أعمالنا 10",
+        "fr": "Détail de réalisation 10",
+        "en": "Project detail 10"
+      },
+      "image": "media/photos/yasmine-10.jpg",
+      "mediaType": "image",
+      "category": "mosque",
+      "status": "published"
+    },
+    {
+      "id": "photo-11",
+      "title": {
+        "ar": "من تفاصيل أعمالنا 11",
+        "fr": "Détail de réalisation 11",
+        "en": "Project detail 11"
+      },
+      "image": "media/photos/yasmine-11.jpg",
+      "mediaType": "image",
+      "category": "mosque",
+      "status": "published"
+    },
+    {
+      "id": "photo-12",
+      "title": {
+        "ar": "من تفاصيل أعمالنا 12",
+        "fr": "Détail de réalisation 12",
+        "en": "Project detail 12"
+      },
+      "image": "media/photos/yasmine-12.jpg",
+      "mediaType": "image",
+      "category": "mosque",
+      "status": "published"
+    },
+    {
+      "id": "photo-13",
+      "title": {
+        "ar": "من تفاصيل أعمالنا 13",
+        "fr": "Détail de réalisation 13",
+        "en": "Project detail 13"
+      },
+      "image": "media/photos/yasmine-13.jpg",
+      "mediaType": "image",
+      "category": "mosque",
+      "status": "published"
+    },
+    {
+      "id": "photo-14",
+      "title": {
+        "ar": "من تفاصيل أعمالنا 14",
+        "fr": "Détail de réalisation 14",
+        "en": "Project detail 14"
+      },
+      "image": "media/photos/yasmine-14.jpg",
+      "mediaType": "image",
+      "category": "mosque",
+      "status": "published"
+    },
+    {
+      "id": "photo-15",
+      "title": {
+        "ar": "من تفاصيل أعمالنا 15",
+        "fr": "Détail de réalisation 15",
+        "en": "Project detail 15"
+      },
+      "image": "media/photos/yasmine-15.jpg",
+      "mediaType": "image",
+      "category": "mosque",
+      "status": "published"
+    },
+    {
+      "id": "photo-16",
+      "title": {
+        "ar": "من تفاصيل أعمالنا 16",
+        "fr": "Détail de réalisation 16",
+        "en": "Project detail 16"
+      },
+      "image": "media/photos/yasmine-16.jpg",
+      "mediaType": "image",
+      "category": "mosque",
+      "status": "published"
+    },
+    {
+      "id": "photo-17",
+      "title": {
+        "ar": "من تفاصيل أعمالنا 17",
+        "fr": "Détail de réalisation 17",
+        "en": "Project detail 17"
+      },
+      "image": "media/photos/yasmine-17.jpg",
+      "mediaType": "image",
+      "category": "mosque",
+      "status": "published"
+    },
+    {
+      "id": "photo-18",
+      "title": {
+        "ar": "من تفاصيل أعمالنا 18",
+        "fr": "Détail de réalisation 18",
+        "en": "Project detail 18"
+      },
+      "image": "media/photos/yasmine-18.jpg",
+      "mediaType": "image",
+      "category": "mosque",
+      "status": "published"
+    },
+    {
+      "id": "photo-19",
+      "title": {
+        "ar": "من تفاصيل أعمالنا 19",
+        "fr": "Détail de réalisation 19",
+        "en": "Project detail 19"
+      },
+      "image": "media/photos/yasmine-19.jpg",
+      "mediaType": "image",
+      "category": "mosque",
+      "status": "published"
+    },
+    {
+      "id": "photo-20",
+      "title": {
+        "ar": "من تفاصيل أعمالنا 20",
+        "fr": "Détail de réalisation 20",
+        "en": "Project detail 20"
+      },
+      "image": "media/photos/yasmine-20.jpg",
+      "mediaType": "image",
+      "category": "mosque",
+      "status": "published"
+    },
+    {
+      "id": "video-1",
+      "title": {
+        "ar": "من موقع العمل 1",
+        "fr": "Sur le chantier 1",
+        "en": "From the project 1"
+      },
+      "image": "media/videos/installation-01.mp4",
+      "mediaType": "video",
+      "category": "mosque",
+      "status": "published"
+    },
+    {
+      "id": "video-2",
+      "title": {
+        "ar": "من موقع العمل 2",
+        "fr": "Sur le chantier 2",
+        "en": "From the project 2"
+      },
+      "image": "media/videos/installation-02.mp4",
+      "mediaType": "video",
+      "category": "mosque",
+      "status": "published"
+    },
+    {
+      "id": "video-3",
+      "title": {
+        "ar": "من موقع العمل 3",
+        "fr": "Sur le chantier 3",
+        "en": "From the project 3"
+      },
+      "image": "media/videos/installation-03.mp4",
+      "mediaType": "video",
+      "category": "mosque",
+      "status": "published"
+    },
+    {
+      "id": "video-4",
+      "title": {
+        "ar": "من موقع العمل 4",
+        "fr": "Sur le chantier 4",
+        "en": "From the project 4"
+      },
+      "image": "media/videos/installation-04.mp4",
+      "mediaType": "video",
+      "category": "mosque",
+      "status": "published"
+    },
+    {
+      "id": "video-5",
+      "title": {
+        "ar": "من موقع العمل 5",
+        "fr": "Sur le chantier 5",
+        "en": "From the project 5"
+      },
+      "image": "media/videos/installation-05.mp4",
+      "mediaType": "video",
+      "category": "mosque",
+      "status": "published"
+    },
+    {
+      "id": "video-6",
+      "title": {
+        "ar": "من موقع العمل 6",
+        "fr": "Sur le chantier 6",
+        "en": "From the project 6"
+      },
+      "image": "media/videos/installation-06.mp4",
+      "mediaType": "video",
+      "category": "mosque",
+      "status": "published"
+    },
+    {
+      "id": "video-7",
+      "title": {
+        "ar": "من موقع العمل 7",
+        "fr": "Sur le chantier 7",
+        "en": "From the project 7"
+      },
+      "image": "media/videos/installation-07.mp4",
+      "mediaType": "video",
+      "category": "mosque",
+      "status": "published"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "job-1",
+      "title": {
+        "ar": "من أعمال ياسمين 01",
+        "fr": "Réalisation Yasmin 01",
+        "en": "Yasmin project 01"
+      },
+      "description": {
+        "ar": "صور من الموقع توثّق تفاصيل الزربية وتناسقها داخل المكان.",
+        "fr": "Des photos sur place pour découvrir les détails du tapis et son harmonie avec l’espace.",
+        "en": "On-site photographs showing the carpet details in their setting."
+      },
+      "image": "media/photos/yasmine-01.jpg",
+      "proof": [
+        "media/photos/yasmine-01.jpg",
+        "media/photos/yasmine-02.jpg",
+        "media/photos/yasmine-03.jpg",
+        "media/photos/yasmine-04.jpg"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "job-2",
+      "title": {
+        "ar": "من أعمال ياسمين 02",
+        "fr": "Réalisation Yasmin 02",
+        "en": "Yasmin project 02"
+      },
+      "description": {
+        "ar": "صور من الموقع توثّق تفاصيل الزربية وتناسقها داخل المكان.",
+        "fr": "Des photos sur place pour découvrir les détails du tapis et son harmonie avec l’espace.",
+        "en": "On-site photographs showing the carpet details in their setting."
+      },
+      "image": "media/photos/yasmine-05.jpg",
+      "proof": [
+        "media/photos/yasmine-05.jpg",
+        "media/photos/yasmine-06.jpg",
+        "media/photos/yasmine-07.jpg",
+        "media/photos/yasmine-08.jpg"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "job-3",
+      "title": {
+        "ar": "من أعمال ياسمين 03",
+        "fr": "Réalisation Yasmin 03",
+        "en": "Yasmin project 03"
+      },
+      "description": {
+        "ar": "صور من الموقع توثّق تفاصيل الزربية وتناسقها داخل المكان.",
+        "fr": "Des photos sur place pour découvrir les détails du tapis et son harmonie avec l’espace.",
+        "en": "On-site photographs showing the carpet details in their setting."
+      },
+      "image": "media/photos/yasmine-09.jpg",
+      "proof": [
+        "media/photos/yasmine-09.jpg",
+        "media/photos/yasmine-10.jpg",
+        "media/photos/yasmine-11.jpg",
+        "media/photos/yasmine-12.jpg"
+      ],
+      "status": "published"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "phone-1",
+      "title": {
+        "ar": "اتصل بنا",
+        "fr": "Appelez-nous",
+        "en": "Call us"
+      },
+      "icon": "phone",
+      "url": "tel:+213555292119",
+      "detail": "0555292119",
+      "status": "published"
+    },
+    {
+      "id": "phone-2",
+      "title": {
+        "ar": "اتصل بنا",
+        "fr": "Appelez-nous",
+        "en": "Call us"
+      },
+      "icon": "phone",
+      "url": "tel:+213674452568",
+      "detail": "0674452568",
+      "status": "published"
+    },
+    {
+      "id": "phone-3",
+      "title": {
+        "ar": "اتصل بنا",
+        "fr": "Appelez-nous",
+        "en": "Call us"
+      },
+      "icon": "phone",
+      "url": "tel:+213560057721",
+      "detail": "0560057721",
+      "status": "published"
+    }
+  ],
+  "community": []
+}
